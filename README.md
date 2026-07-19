@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Aarti Sharma</h1>
 <h3 align="center">Full Stack Developer — React.js · Node.js · Supabase · Stripe</h3>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sharma21aarti&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/sharma21aarti?tab=followers">
     <img src="https://img.shields.io/github/followers/sharma21aarti?label=Follow&style=social" alt="Follow" />
   </a>
-</p>
+</p> -->
 
 ---
 
@@ -108,17 +108,4 @@ Recipe search app with dynamic search and smooth UI animations.
   </a>
 </p>
 
-<!--
-SETUP NOTES:
-1. Create a PUBLIC repo named exactly "sharma21aarti" and add this as README.md.
-2. If GitHub Stats / Streak images still show as broken after pushing:
-   - Paste the raw image URL directly into a browser tab. If it loads
-     there but not on GitHub, it's usually a temporary GitHub image-proxy
-     cache issue — wait a few minutes and hard-refresh (Ctrl+Shift+R).
-   - If it does NOT load in the browser either, the free public instance
-     is rate-limited (very common — anuraghazra's hosted service caps
-     requests). Fix: fork https://github.com/anuraghazra/github-readme-stats
-     and https://github.com/DenverCoder1/github-readme-streak-stats,
-     deploy your own free Vercel instance of each, then swap the domain
-     in the image URLs above for your own deployed URL.
--->
+
