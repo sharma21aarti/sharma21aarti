@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Aarti Sharma</h1>
 <h3 align="center">Full Stack Developer — React.js · Node.js · Supabase · Stripe</h3>
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sharma21aarti&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/sharma21aarti?tab=followers">
     <img src="https://img.shields.io/github/followers/sharma21aarti?label=Follow&style=social" alt="Follow" />
   </a>
-</p> -->
+</p> 
 
 ---
 
